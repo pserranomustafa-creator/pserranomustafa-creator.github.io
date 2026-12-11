@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pserranomustafa-creator.github.io/fabrica-sitio/sitemap.xml
